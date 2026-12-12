@@ -212,3 +212,12 @@ FX Replay calendar listed 08:30 ET initial jobless claims (187k actual vs 207k f
 
 29 mixed-rule simulated trades, 10 wins/19 losses, cumulative net -$2,449.00; expected balance $47,551.00. Checkpoint January 18, 2024 10:59:59 ET, no open position; full year and three-year span remain unfinished.
 
+## January 19, 2024 — two bullish sweep-and-IFVG tests
+FX Replay listed 10:00 ET Michigan consumer sentiment as high impact, with 5-year inflation expectations medium and existing home sales low. Pre-open 4h, 1h and 15m charts reviewed; strong prior overnight advance had pulled back into the open. The simulated fills assume one-tick entry/stop slippage and cannot be treated as realistic news execution.
+
+09:33 long 7 MNQ requested 17188.25, filled 17188.50 after 09:32 low 17166.25 swept 09:15–29 15m low 17188.75 and 1m bearish FVG 17181–17182.75 inverted upward. Stop 17163.75 (2.5 under sweep), target 17220.00, 2.5 below pre-open 15m high 17222.50; 09:30 high 17201 was an intermediate obstacle. Estimated modeled stop loss $359.10 and target reward $431.90 (~1.20 net R). Held through high-impact 10:00 release, target filled at 10:00 at 17220: gross +$441 less $9.10 = +$431.90. Event timing coincided with the fill; causation cannot be inferred, and live news execution could differ.
+
+10:15 long 6 MNQ requested 17193, filled 17193.25: 10:05–09 low 17168.75 swept 10:00–04 low 17196.50 and the 1m bearish gap 17187–17191.50 inverted upward. Stop 17166.25 (2.5 below sweep); target 17223.75 just below 10:04 high 17224.25. Estimated stop loss $334.80, target net $358.20 (~1.07 net R). Target filled at 10:40: +$366 gross less $7.80 = +$358.20. Both followed sweeps within a larger bullish context; two winners cannot establish a reliable trend filter or edge.
+
+10:55 bullish IFVG was not taken because the nearby overnight high around 17250 offered less than 1:1 against the buffered low below 17205.50; no farther target verified prospectively. No other position through 10:59. One-minute screen started at 09:29 and restarted after each position, omitting earlier gaps and entry signals during positions; 2m/3m, 5m, 30m, daily and MES SMT were not systematically screened. Day net +$790.10; 31 mixed-rule trades, 12 wins/19 losses, cumulative net -$1,658.90, expected balance $48,341.10. Checkpoint January 19, 2024 10:59:59 ET, no open position. Full year and three-year period remain unfinished.
+
