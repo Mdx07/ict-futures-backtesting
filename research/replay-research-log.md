@@ -268,3 +268,12 @@ FX Replay calendar listed 08:30 ET core PCE as high impact (year-on-year 2.9% ac
 
 Day -$149.20. Screening began 09:29 and restarted after each position, omitting earlier gaps and entries during open positions; 2m/3m, 5m, 30m, daily and MES SMT were not systematically screened. 42 mixed-rule trades, 18 wins and 24 losses, cumulative net -$975.40, expected balance $49,024.60. Checkpoint January 26, 2024 10:59:59 ET, no open position; full year and three-year period remain unfinished.
 
+## January 29, 2024 — two bearish sweep tests
+FX Replay calendar listed Dallas Fed manufacturing at 10:30 ET as low impact; the later bill auctions were at 11:30. Pre-open 4h, 1h and 15m showed a prior larger advance followed by range trading. The news classification comes from FX Replay; no causal or live-execution inference.
+
+09:47 short 6 MNQ requested 17560.50 filled 17560.25 after 09:40–44 5m high 17584.75 swept 09:35–39 high 17578.50 and a 1m bullish FVG 17562–17568.75 inverted down. Stop 17587.25 above sweep; target 17530.00 one tick above the 09:31 low 17529.75. Modeled stop loss $334.80 and target net $355.20. Target filled 10:04 at 17530: gross +$363 minus $7.80 fee = +$355.20.
+
+10:21 short 8 MNQ requested 17552.75 filled 17552.50 after 10:15–19 5m high 17570.50 swept 10:10–14 high 17560.50 and the one-tick 1m bullish FVG 17560.50–17560.75 inverted down. Stop 17573.00 above sweep; target 17527.25, 2.5 points above 10:04 low 17524.75. Modeled stop $342.40 and target net $393.60. Target filled 11:00 at 17527.25: +$404 gross less $10.40 = +$393.60. This second trade entered within 09:30–11:00 but exited after 11:00; the 10:30 listed event occurred during the hold. The one-tick FVG should be tagged for comparison rather than assumed reliable.
+
+Day +$748.80; expected balance $49,773.40. Total 44 mixed-rule trades, 20 wins and 24 losses, cumulative net -$226.60. One-minute scan started 09:29 and restarted after each position; earlier gaps and signals during open positions were omitted, and 2m/3m, 5m, 30m, daily and MES SMT were not systematically screened. Two winners cannot demonstrate an optimized strategy. Checkpoint January 29, 2024 11:00:59 ET, no open position; full year and three-year period remain unfinished.
+
