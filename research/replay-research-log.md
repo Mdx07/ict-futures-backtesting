@@ -295,3 +295,14 @@ FX Replay calendar listed 08:15 ET ADP employment as high impact (107k actual vs
 
 Day +$105.10, no other orders through 10:59. One-minute screen began 09:29 and restarted after positions; gaps formed earlier and signals during open positions omitted. 2m/3m, 5m, 30m, daily and MES SMT not systematically screened. 48 mixed-rule trades, 21 wins and 27 losses, cumulative net -$780.00, expected balance $49,220.00. Checkpoint January 31, 2024 10:59:59 ET, no open position; full year and three-year span remain unfinished.
 
+## February 1, 2024 — two losses around ISM release
+FX Replay calendar listed 08:30 ET initial claims, unit labor costs and productivity medium impact; 09:45 S&P manufacturing PMI low; 10:00 ISM manufacturing PMI high with components medium. Pre-open 4h, 1h and 15m reviewed. One-tick simulator fills do not establish realistic execution around releases.
+
+09:40 long 8 MNQ requested 17325 filled 17325.25: developing 09:40–44 5m low 17306.75 swept 09:35–39 low 17311.50 and the 1m bearish FVG 17321.25–17323.75 inverted upward. Stop 17304.25 below sweep by 2.5; target 17350.50 one tick below pre-open hourly high 17350.75, with 17334 and 17337.50 intermediate highs. Modeled stop loss $350.40 and target net $393.60. Stop filled 09:49 at 17304: -$340 gross less $10.40 = -$350.40. The 09:45 release occurred during the hold; causal attribution is not established.
+
+09:59 bullish inversion was not traded immediately before the scheduled 10:00 high-impact ISM event; this is one discretionary news decision, not evidence a news filter improves results.
+
+10:13 short 7 MNQ requested 17337 filled 17336.75: developing 10:10–14 5m high 17357.75 swept 10:05–09 high 17356.25, and 1m bullish gap 17346–17346.75 inverted downward. Stop 17360.25 above sweep; target 17311.25 one tick above 10:07 low 17311. Modeled stop loss $341.60 and target net $347.90. At 10:21 the low was 17312.25, one point above target; price then rallied and stop filled 10:28 at 17360.50: -$332.50 gross less $9.10 = -$341.60. The unfilled target is a real loss, not a hypothetical win. Compare target buffers prospectively including their effect on achievable net reward/risk.
+
+Day net -$692.00, leaving $308 under the manually monitored net $1,000 daily gate under simulated fills; no other trades through 10:59. Screen began 09:29 and restarted after trades, omitting prior gaps and signals during positions; 2m/3m, 5m, 30m, daily and MES SMT were not systematically screened. 50 mixed-rule trades, 21 wins/29 losses, cumulative net -$1,472.00, expected balance $48,528.00. Checkpoint February 1 2024 10:59:59 ET, no open position; full year and three-year span remain unfinished.
+
