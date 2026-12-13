@@ -241,3 +241,12 @@ The entry was within 09:30–11:00 ET but the position stayed open until 14:46, 
 
 Day net +$392.80. Expected account balance $48,148.90, 36 mixed-rule trades, 14 wins and 22 losses, cumulative net -$1,851.10. Checkpoint January 23, 2024 14:46:59 ET, no open position; full year and three-year span remain unfinished.
 
+## January 24, 2024 — post-PMI reversal and countertrend comparison
+FX Replay calendar listed 09:45 ET S&P Global Manufacturing and Services PMI as high impact and Composite PMI as medium; 10:30 crude stocks low. Pre-open 4h, 1h and 15m showed a strong preceding rise. The replay uses one-tick modeled slippage; news-time execution in a real market can differ and causation is not established.
+
+10:06 long 6 MNQ requested 17661.75 filled 17662.00 after 10:00–04 5m low 17638.50 swept 09:55–59 low 17662 and the 1m bearish gap 17656–17661 inverted upward. Stop 17634.75 was 2.5 below the stronger 09:40 low 17637.25; target 17693.00, 2.5 below the 09:30 high 17695.50, with 17678.50 an intermediate obstacle. Modeled stop loss $337.80 and target net reward $364.20. Target filled 10:14 at 17693: +$372 gross minus $7.80 commission = +$364.20. It entered 21 minutes after the listed 09:45 releases.
+
+10:47 short 6 MNQ requested 17743.50 filled 17743.25 after developing 10:45–49 5m high 17765 swept the 10:40–44 high 17763.25; 1m bullish gaps 17744–17749.75 and 17753–17755 inverted downward. This tested a countertrend reversal following a strong morning advance. Stop 17767.50 was 2.5 over sweep; target 17715.75, 2.5 above 10:33 low 17713.25, with 17727.75 an intermediate low. Modeled loss $301.80 and target net $322.20. Target filled 11:07 at 17715.75: +$330 gross less $7.80 commission = +$322.20. The entry was before 11:00 ET, but exit occurred after the entry window. Both trades won, but two discretionary trades cannot establish an edge or prove a countertrend or trend filter.
+
+Potential 09:47 and 09:53 bullish inversions were skipped because the nearby 09:30 high offered less than 1:1 against a stop below the larger 09:40 low; no further draw verified at the time. One-minute screen started 09:29 and restarted after the first trade, omitting earlier gaps and signals during positions. 2m/3m, 5m, 30m, daily and MES SMT were not systematically screened. Day +$686.40. Expected balance $48,835.30; 38 mixed-rule trades, 16 wins and 22 losses, cumulative net -$1,164.70. Checkpoint January 24 2024 11:07:59 ET, no open position; full year and three-year period remain unfinished.
+
