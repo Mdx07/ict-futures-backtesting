@@ -286,3 +286,12 @@ FX Replay calendar listed 09:00 ET housing-price index as medium, 09:05 Redbook 
 
 Day -$658.50, inside the manual $1,000 net daily gate under simulated fills. One-minute screen began at 09:29 and restarted after the first position; pre-existing gaps and signals while positions were open omitted. 2m/3m, 5m, 30m, daily and MES SMT were not systematically screened. 46 mixed-rule trades, 20 wins and 26 losses, cumulative net -$885.10, expected balance $49,114.90. Checkpoint January 30, 2024 12:15:59 ET, no open position; full year and three-year period unfinished.
 
+## January 31, 2024 — pre-FOMC morning
+FX Replay calendar listed 08:15 ET ADP employment as high impact (107k actual vs 145k forecast), 09:45 Chicago PMI medium, 10:30 crude stocks low, and the Fed rate decision and statement at 14:00 plus press conference at 14:30 high impact. Four-hour, hourly and 15m context reviewed pre-open. Simulated one-tick fills should not be taken as realistic news execution or as evidence of causation.
+
+09:36 short 7 MNQ requested 17407 filled 17406.75: developing 09:30–44 15m high 17426.25 swept 09:15–29 high 17401.50 and 1m bullish FVG 17409–17411.50 inverted downward. Stop 17428.75 above sweep, target 17374.25 above 09:30 low 17371.75. Modeled stop loss $320.60 and net reward $445.90. Target filled 09:40 at 17374.25: gross +$455 less $9.10 commission = +$445.90. Closed before the 09:45 release.
+
+09:48 long 6 MNQ requested 17372 filled 17372.25: developing 09:45–49 5m low 17347.25 swept 09:40–44 low 17355, and 1m bearish FVG 17363.50–17368.75 inverted upward. Stop 17344.75 below sweep, target 17423.75 below 09:34 high 17426.25; 17381.50 an intermediate obstacle. Modeled stop loss $340.80 and target net $610.20. Stop filled 10:14 at 17344.50: -$333 gross less $7.80 = -$340.80. This was a countertrend bounce attempt after the open's decline; the sweep and IFVG did not hold here. The trade entered three minutes after the medium-impact PMI release; a causal effect is unproven.
+
+Day +$105.10, no other orders through 10:59. One-minute screen began 09:29 and restarted after positions; gaps formed earlier and signals during open positions omitted. 2m/3m, 5m, 30m, daily and MES SMT not systematically screened. 48 mixed-rule trades, 21 wins and 27 losses, cumulative net -$780.00, expected balance $49,220.00. Checkpoint January 31, 2024 10:59:59 ET, no open position; full year and three-year span remain unfinished.
+
