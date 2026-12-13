@@ -257,3 +257,14 @@ At 10:07 long 5 MNQ requested 17679.25 filled 17679.50 after 10:00–04 5m low 1
 
 The 09:52 bearish candidate had a sweep but the nearby low was too close for 1:1 against a protected stop; 10:41 bullish inversion likewise had a nearer high within the protective stop distance. These are unexecuted candidates. One-minute screening began at 09:29 and restarted after the position, omitting pre-existing gaps and signals while in the trade; 2m/3m, 5m, 30m, daily and MES SMT not systematically screened. No other order through 10:59. Day +$338.50. Expected balance $49,173.80; 39 mixed-rule trades, 17 wins and 22 losses, cumulative net -$826.20. Checkpoint January 25, 2024 10:59:59 ET, no open position; one year and three-year period unfinished.
 
+## January 26, 2024 — post-PCE simulated trades
+FX Replay calendar listed 08:30 ET core PCE as high impact (year-on-year 2.9% actual vs 3.0% forecast), with other income and spending releases medium; 10:00 pending home sales was medium. Pre-open 4h, 1h and 15m charts were reviewed. Simulator slippage and fills are not proof of realistic live execution, especially around news.
+
+09:38 long 6 MNQ requested 17550 filled 17550.25: developing 09:35–39 5m low 17528 swept 09:30–34 low 17535.25; 1m bearish gap 17542.75–17546.50 inverted up. Stop 17525.50 below sweep by 2.5, target 17596.00 below pre-open hourly high 17598.50, with 09:34 high 17571.50 an intermediate obstacle. Modeled stop $307.80 and target net $541.20. Stop filled 09:52 at 17525.25, -$300 gross minus $7.80 = -$307.80.
+
+10:07 long 6 MNQ requested 17528.75 filled 17529: developing 10:05–09 5m low 17504 swept 10:00–04 low 17526.50 and 1m bearish gap 17517.75–17526.50 inverted up. Stop 17501.50, target 17569.00 below 09:34 high 17571.50, intermediate high 17550.50. Modeled stop $340.80 and net reward $472.20. Target filled 10:26 at 17569: +$480 gross less $7.80 = +$472.20.
+
+10:39 short 7 MNQ requested 17590 filled 17589.75 after developing 10:35–39 5m high 17608.75 swept the 10:30–34 high 17603.25; 1m bullish gap 17597–17597.50 inverted down. Stop 17611.25 above sweep, target 17561.75 above 10:26 low 17559.25; intermediate 17585.25. This was counter to a strong recovery. Modeled net loss $313.60 and net reward $382.90. Stop filled 10:50 at 17611.50, -$304.50 gross less $9.10 = -$313.60. The news scheduled at 10:00 preceded the latter two trades; no causal claim.
+
+Day -$149.20. Screening began 09:29 and restarted after each position, omitting earlier gaps and entries during open positions; 2m/3m, 5m, 30m, daily and MES SMT were not systematically screened. 42 mixed-rule trades, 18 wins and 24 losses, cumulative net -$975.40, expected balance $49,024.60. Checkpoint January 26, 2024 10:59:59 ET, no open position; full year and three-year period remain unfinished.
+
