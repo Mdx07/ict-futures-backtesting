@@ -349,3 +349,8 @@ Modeled loss at 17820.75 with one adverse exit tick and $9.10 commission was $31
 
 Cumulative: 53 mixed-rule trades, 22 wins and 31 losses, net -$1,793.10, verified balance $48,206.90. Checkpoint February 8, 2024 10:59:59 ET, no open position; full year and three-year span remain unfinished.
 
+## February 9, 2024 — partial scan without an order
+FX Replay's calendar showed no listed US releases during 09:30–11:00 ET; the oil rig count at 13:00 was low impact and the Fed speech at 13:30 medium. The 15m chart was visually reviewed pre-open. A 1m bullish inversion at 10:08 followed a developing 5m sweep to 17922.75; an initial stop below that low and the nearby 10:00 high 17954 did not offer 1:1 after costs from the observed close 17942.25, so no order was taken. Other observed candidates were passed for insufficient room to identified nearby liquidity or unconfirmed context. These discretionary omissions are not evidence those setups would have lost.
+
+The 1m scan started at 09:29, omitting gaps formed earlier. 2m/3m, exhaustive 5m/15m gap inventory, 30m/1h/4h/daily and MES SMT were not systematically reviewed. No orders; cumulative 53 mixed-rule trades, 22 wins/31 losses, -$1,793.10 net, balance $48,206.90. Checkpoint February 9, 2024 10:59:59 ET, no open position. Full year and three-year period remain unfinished; no optimized method has been established.
+
