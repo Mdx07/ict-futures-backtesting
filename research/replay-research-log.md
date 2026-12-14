@@ -392,3 +392,10 @@ At 09:32 short 8 MNQ requested 17786.25, filled 17786.00, after the developing o
 
 No further orders; 1m scan restarted at 09:40, omitting pre-existing gaps and signals while the position was open. The 2m/3m, comprehensive 5m/15m gaps, 30m/1h/4h/daily and MES SMT were not systematically screened. Cumulative 55 mixed-rule trades, 23 wins/32 losses, net -$1,744.10, verified balance $48,255.90. Checkpoint February 19, 2024 10:59:59 ET, no open position; full year and three-year period remain incomplete.
 
+## February 20, 2024 — missed long and developing gap
+FX Replay showed no listed releases during the morning window; 11:30 bill auctions were low impact. The 15m chart was reviewed pre-open. At 10:33 a bullish 1m inversion of 17496.50–17505.25 closed 17508.00 after the developing 10:30–34 5m low 17482 swept the 10:25–29 low 17503.75. A stop at 17479.50 and a target at 17545.50, 2.5 below the 10:18 high 17548, were considered. At decision time the developing 10:30–34 5m candle high 17511.25 was below the 10:20–24 low 17513.75, suggesting a possible bearish gap in the target path. The candle had not closed and the candidate was skipped.
+
+At 10:34 that developing candle reached 17520.50, eliminating the proposed 5m gap before it could be confirmed. Later one-minute bars reached 17550 at 10:46, above the considered 17545.50 target; observed lows from 10:34 through 10:46 stayed above 17479.50. This is a retrospective price-path observation of a missed setup, not an executed win or a guaranteed fill, and is important evidence against treating a developing gap as a confirmed barrier. No P&L is assigned to it. No order was placed during the session.
+
+The 1m scanner began 09:29 and omitted older gaps; 2m/3m, all pre-existing 5m/15m gaps, 30m/1h/4h/daily and MES SMT were not systematically screened. Cumulative remains 55 mixed-rule trades, 23 wins/32 losses, net -$1,744.10, balance $48,255.90. Checkpoint February 20, 2024 10:59:59 ET, no open position. Full year and three-year period remain unfinished; this single missed opportunity does not prove a better rule.
+
