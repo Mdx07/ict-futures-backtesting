@@ -426,3 +426,8 @@ At 09:56 price fell to 18085 and the stop filled at 18099.75: -$324 gross less $
 
 Cumulative 60 mixed-rule trades, 26 wins/34 losses, -$1,154.30 net, verified balance $48,845.70. Checkpoint February 23, 2024 10:59:59 ET, no open position. Full year and three-year period remain unfinished; no strategy or target-gap filter is validated.
 
+## February 26, 2024 — partial scan around home-sales release
+FX Replay listed 10:00 ET new home sales change as medium impact. The 15m chart was visually reviewed pre-open. Downward 1m inversions at 09:56 and 09:57 were not taken immediately before the scheduled release; a discretionary news decision, not evidence of an improved filter. At 10:08 a bullish 1m inversion closed 18007.75. A protected stop below the 10:00 low 17967.75, allowing a 2.5-point buffer, was 17965.25; the 09:31 high 18050.75 provided less than 1:1 after modeled costs from the observed close, so the candidate was skipped. Other observed candidates were passed when the identified nearby draw did not meet the considered stop and cost assumptions. No orders were entered.
+
+1m screening began 09:29, omitting pre-existing gaps; 2m/3m, complete 5m/15m gaps, 30m/1h/4h/daily and MES SMT were not systematically screened. Cumulative remains 60 mixed-rule trades, 26 wins/34 losses, -$1,154.30 net and $48,845.70 balance. Checkpoint February 26, 2024 10:59:59 ET, no open position; full year and three-year span remain unfinished. Skipped setups carry no actual P&L and do not establish an optimized strategy.
+
