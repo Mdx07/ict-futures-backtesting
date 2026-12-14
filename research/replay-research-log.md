@@ -417,3 +417,12 @@ FX Replay listed 08:30 ET initial claims medium, 09:45 manufacturing and service
 
 Day +$14.90 net. The 1m scan began 09:29 and restarted after each trade; previously formed gaps and signals while positions were open were omitted. 2m/3m, complete 5m/15m gaps, 30m/1h/4h/daily and MES SMT were not systematically screened. Cumulative 59 mixed-rule trades, 26 wins/33 losses, -$819.90 net, verified balance $49,180.10. Checkpoint February 22, 2024 10:59:59 ET, no open position; full year and three-year period remain unfinished.
 
+## February 23, 2024 — failed continuation after a sweep
+FX Replay showed no listed event in the 09:30–11:00 ET window; the next listed oil rig count was 13:00 low impact. The 15m chart was visually reviewed pre-open and 5m at entry; this was not an exhaustive inventory of all gaps.
+
+At 09:53 long 8 MNQ requested 18119.75 and filled 18120.00 after the developing 09:50–54 5m low 18102.50 swept the 09:45–49 low 18106.50 and a 1m bearish FVG 18115.75–18117 inverted upward. Stop 18100 was 2.5 below that developing sweep. Target 18142.50 was 2.5 below the 09:37 high 18145, with the 09:44 high 18140.75 an intermediate obstacle. No local opposing 5m FVG was identified from the reviewed candles in the immediate target area, but older 5m/15m zones were not comprehensively verified. Modeled loss with one adverse exit tick and $10.40 commission was $334.40; net target reward was $349.60, about 1.05 R.
+
+At 09:56 price fell to 18085 and the stop filled at 18099.75: -$324 gross less $10.40 = -$334.40. Across the later screened 09:56–10:59 candles the maximum was 18114.25 and minimum 18013, so the earlier target was not revisited during that interval. A wider stop could incur a larger loss and its outcome was not tested; no alternative fill or improvement is asserted. No further orders. The 1m scanner began 09:29 and restarted after the trade; earlier gaps and signals while open omitted. 2m/3m, exhaustive 5m/15m, 30m/1h/4h/daily and MES SMT were not systematically screened.
+
+Cumulative 60 mixed-rule trades, 26 wins/34 losses, -$1,154.30 net, verified balance $48,845.70. Checkpoint February 23, 2024 10:59:59 ET, no open position. Full year and three-year period remain unfinished; no strategy or target-gap filter is validated.
+
