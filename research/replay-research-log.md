@@ -359,3 +359,10 @@ FX Replay listed a 09:20 ET Fed Bowman speech as medium impact; 11:30 auctions w
 
 No orders; 1m screening began at 09:29 and omitted pre-existing gaps. 2m/3m, comprehensive 5m/15m gap mapping, 30m/1h/4h/daily and MES SMT were not systematically screened. Cumulative remains 53 mixed-rule trades, 22 wins/31 losses, net -$1,793.10, balance $48,206.90. Checkpoint February 12, 2024 10:59:59 ET, no open position. Full-year and three-year spans unfinished; no verified optimal strategy.
 
+## February 13, 2024 — post-CPI partial morning scan
+FX Replay listed 08:30 ET CPI as high impact: year-over-year 3.1% actual versus 2.9% forecast, and core year-over-year 3.9% versus 3.7%. A large decline was visible before the New York open, followed by a morning rebound; the 15m chart was visually reviewed before the open and at 10:52. One-tick simulation is not evidence of realistic execution around volatile releases.
+
+At 10:52 a bullish 1m inversion of 17763–17767.25 closed at 17770 after the developing 10:50–54 5m low 17756 swept the 10:45–49 low 17767.25. A stop below 17756 and a target below the 10:44 high 17792 offered a possible 1:1 after modeled costs, but the 15m chart visually showed the target in the vicinity of a large opposing bearish gap around the CPI move. Its exact candle boundaries were not verified, so this was treated as an uncertain obstacle and no order was entered. Other candidates were passed when nearby identified liquidity was too close to support the protected stop and costs. These observations are not simulated outcomes or proof of a gap filter's effectiveness.
+
+No orders. The 1m screen began at 09:29, omitting older gaps; 2m/3m, comprehensive 5m/15m gap inventory, 30m/1h/4h/daily and MES SMT were not systematically screened. Cumulative remains 53 mixed-rule trades, 22 wins/31 losses, -$1,793.10 net and $48,206.90 balance. Checkpoint February 13, 2024 10:59:59 ET, no open position; full-year and three-year spans remain unfinished.
+
